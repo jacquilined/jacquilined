@@ -17,4 +17,5 @@ AI
 Backend Development
 
 📫 Connect with me
-LinkedIn : www.linkedin.com/in/nofia-dewi-fitriana-04bb5331a
+LinkedIn : www.linkedin.com/in/nofiadewifitriana
+
